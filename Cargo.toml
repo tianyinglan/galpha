@@ -1,0 +1,35 @@
+[package]
+name = "galpha"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# Async runtime
+tokio = { version = "1.35", features = ["full"] }
+
+# Ethereum libraries
+alloy = { version = "0.8", features = ["full", "node-bindings", "rpc-types", "signer-local"] }
+
+# JSON-RPC and serialization
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+# Decimal precision for financial calculations
+rust_decimal = "1.33"
+
+# Logging
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+# Error handling
+anyhow = "1.0"
+thiserror = "1.0"
+
+# Hex encoding/decoding
+hex = "0.4"
+
+# Environment variables
+dotenv = "0.15"
+
+# Async trait
+async-trait = "0.1"
