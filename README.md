@@ -95,6 +95,7 @@ echo '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{}}' | cargo run
 ### List Available Tools
 
 **Command**
+
 echo '{"jsonrpc":"2.0","id":1,"method":"tools/list","params":{}}' | cargo run
 
 ```json
@@ -150,7 +151,9 @@ echo '{"jsonrpc":"2.0","id":1,"method":"tools/list","params":{}}' | cargo run
 ### Get Balance
 
 **Command**
+
 **ETH**
+
 echo '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"get_balance","arguments":{"address":"0x3fe07f0c213aad8b95102ad480b1bbeddee792b2"}}}' | cargo run
 **USDC**
 echo '{"jsonrpc":"2.0","id":2,"method":"tools/call","params":{"name":"get_balance","arguments":{"address":"0x3fe07f0c213aad8b95102ad480b1bbeddee792b2","token_address":"0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"}}}' | cargo run
@@ -193,10 +196,15 @@ echo '{"jsonrpc":"2.0","id":2,"method":"tools/call","params":{"name":"get_balanc
 ### Get Token Price
 
 **Command**
+
 echo '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"get_token_price","arguments":{"token":"USDC","quote_token":"WETH"}}}' | cargo run
+
 **USDC/WETH**
+
 echo '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"get_token_price","arguments":{"token":"USDC","quote_token":"WETH"}}}' | cargo run
+
 **WBTC/WETH**
+
 echo '{"jsonrpc":"2.0","id":3,"method":"tools/call","params":{"name":"get_token_price","arguments":{"token":"WBTC","quote_token":"WETH"}}}' | cargo run
 
 **Request:**
@@ -219,9 +227,13 @@ echo '{"jsonrpc":"2.0","id":3,"method":"tools/call","params":{"name":"get_token_
 ### Swap Tokens (Simulation)
 
 **Command**
+
 **ETH->USDC(0.1 ETH)**
+
 echo '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"swap_tokens","arguments":{"from_token":"ETH","to_token":"USDC","amount":"0.1","slippage_tolerance":0.5}}}' | cargo run
+
 **USDC → ETH (100 USDC)**
+
 echo '{"jsonrpc":"2.0","id":2,"method":"tools/call","params":{"name":"swap_tokens","arguments":{"from_token":"USDC","to_token":"ETH","amount":"100","slippage_tolerance":0.5}}}' | cargo run
 
 **Request:**
